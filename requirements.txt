@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-dotenv
+langchain
+langchain-community
+langchain-openai
+chromadb
+pypdf
+sqlalchemy
+pandas
+sentence-transformers
+python-jose
+passlib[bcrypt]
+psycopg2-binary
+tiktoken
+openai

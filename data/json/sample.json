@@ -1,0 +1,14 @@
+[
+  {
+    "department": "finance",
+    "report": "Q3 revenue dropped by 12% in the APAC region due to supply chain disruptions."
+  },
+  {
+    "department": "finance",
+    "report": "Unexpected operational expenses increased by 18% during Q3."
+  },
+  {
+    "department": "hr",
+    "report": "Employee attrition increased by 7% in Q3."
+  }
+]
